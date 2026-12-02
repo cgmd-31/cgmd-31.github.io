@@ -25,6 +25,11 @@ import gizmoConsoSlideShowSeven from "../assets/GizmoConso/gizmoConsoShowCase7.p
 import gizmoV2SlideShowOne from "../assets/GizmoV2/s01-portal.png";
 import gizmoV2SlideShowTwo from "../assets/GizmoV2/s02-module-home.png";
 import gizmoV2SlideShowThree from "../assets/GizmoV2/s03-overview.png";
+import gizmoV2SlideShowFour from "../assets/GizmoV2/s04-create-form.png";
+import gizmoV2SlideShowFive from "../assets/GizmoV2/s07-for-computation.png";
+import gizmoV2SlideShowSix from "../assets/GizmoV2/s11-approver.png";
+import gizmoV2SlideShowSeven from "../assets/GizmoV2/s12-tax.png";
+import gizmoV2SlideShowEight from "../assets/GizmoV2/s13-history.png";
 import * as ProjectShowcase from "@/components/project-showcase/ProjectShowcase";
 import type { Project } from "@/components/project-showcase/ProjectShowcase";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
@@ -203,10 +208,19 @@ const projects: Project[] = [
   {
     title: "GIZMO V2",
     description:
-      "Gizmo replaces paper and spreadsheet steps with one system. Each department has its own portal, and a document moves from one portal to the next as it's approved.",
+      "The redesigned Gizmo, rebuilt around a new portal hub. Its Accounting portal runs voucher payables from creation through computation, approval and tax, with a full history of every step. It also adds a built-in AI assistant that helps users with their work inside the system.",
     logo: gizmoImg,
-    slides: [gizmoV2SlideShowOne, gizmoV2SlideShowTwo, gizmoV2SlideShowThree],
-    tags: ["Vite React Js", "Sass", "Design System"],
+    slides: [
+      gizmoV2SlideShowOne,
+      gizmoV2SlideShowTwo,
+      gizmoV2SlideShowThree,
+      gizmoV2SlideShowFour,
+      gizmoV2SlideShowFive,
+      gizmoV2SlideShowSix,
+      gizmoV2SlideShowSeven,
+      gizmoV2SlideShowEight,
+    ],
+    tags: ["Vite React Js", "Sass", "Design System", "AI Assistant"],
   },
 ];
 
