@@ -208,7 +208,7 @@ const projects: Project[] = [
   {
     title: "GIZMO V2",
     description:
-      "The redesigned Gizmo, rebuilt around a new portal hub. Its Accounting portal runs voucher payables from creation through computation, approval and tax, with a full history of every step. It also adds a built-in AI assistant that helps users with their work inside the system.",
+      "The redesigned Gizmo, rebuilt around a new portal hub. Its Accounting portal runs voucher payables from creation through computation, approval and tax, with a full history of every step. It also adds a built-in AI assistant that generates reports on request and surfaces quick insights, such as total sales, without digging through the data.",
     logo: gizmoImg,
     slides: [
       gizmoV2SlideShowOne,
